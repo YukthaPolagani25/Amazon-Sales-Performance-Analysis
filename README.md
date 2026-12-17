@@ -4,7 +4,7 @@ Amazon Sales Performance Analysis using Excel with data cleaning, PivotTables, K
 
 ## Project Overview
 
-This project analyzes one month of Amazon e-commerce order-level data using Microsoft Excel. The objective is to transform raw sales data into meaningful business insights through data cleaning, preprocessing, PivotTables, KPIs, interactive slicers, and dashboard visualizations.
+This project analyzes February to early April 2025 Amazon e-commerce order-level data using Microsoft Excel. The objective is to transform raw sales data into meaningful business insights through data cleaning, preprocessing, PivotTables, KPIs, interactive slicers, and dashboard visualizations.
 
 ## Business Questions
 
@@ -66,7 +66,8 @@ An interactive Excel dashboard was created to provide a clear overview of Amazon
 
 ### Key Performance Indicators
 
-- Total Sales: ₹243,845
+- Total Order Value (all statuses): ₹243,845
+- Delivered Sales: ₹88,530
 - Total Orders: 250
 - Average Order Value: ₹975.38
 - Delivered Orders: 88
@@ -99,6 +100,7 @@ The dashboard includes slicers for:
 - Miami recorded the highest sales among customer locations with ₹31,700, while San Francisco recorded the lowest with ₹16,195.
 - PayPal was the most-used payment method with 60 orders, representing 24% of total orders.
 - Out of 250 orders, 88 were delivered (35.2%), 77 were cancelled (30.8%), and 85 were pending (34.0%).
+- Among delivered orders, Laptop was the top product (25,600) and Electronics the top category (55,900).
 
 ## Tools & Skills
 
